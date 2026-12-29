@@ -26,7 +26,7 @@ S3 For All - это простой и легкий плагин для Obsidian,
 
 1. Клонируйте репозиторий
    ```bash
-   git clone https://github.com/zabojeb/s3-for-all.git
+   git clone https://github.com/voropaew/s3-for-all.git
    ```
 
 2. Переместите его в папку .obsidian/plugins вашего хранилища

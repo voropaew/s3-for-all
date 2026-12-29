@@ -25,7 +25,7 @@ Thanks to the Obsidian community for helping with development ❤️
 
 1. Clone the repository to your local machine.
    ```bash
-   git clone https://github.com/zabojeb/s3-for-all.git
+   git clone https://github.com/voropaew/s3-for-all.git
    ```
 
 2. Move it to your vault's `.obsidian/plugins` folder
